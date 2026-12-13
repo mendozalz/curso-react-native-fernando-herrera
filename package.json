@@ -1,0 +1,11 @@
+{
+  "name": "curso-react-native-fernando-herrera",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Curso con React Native - Desarrollo con Fernando Herrera",
+  "workspaces": [
+    "02-testing-app",
+    "03-counter-app",
+    "04-calculator-app"
+  ]
+}
