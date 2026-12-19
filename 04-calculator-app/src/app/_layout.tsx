@@ -1,8 +1,16 @@
-import { Colors } from '@/constants/theme'
 import { useFonts } from 'expo-font'
+import { NavigationBar } from 'expo-navigation-bar'
 import { Slot } from 'expo-router'
 import { StatusBar } from 'expo-status-bar'
-import { View } from 'react-native'
+import { Platform, View } from 'react-native'
+import { globalStyles } from '../../styles/global-styles'
+
+
+const isAndroid = Platform.OS === 'android';
+
+if (isAndroid){
+  NavigationBar.setStyle("light");
+}
 
 const RootLayout = () => {
   const [loaded] = useFonts({
@@ -14,7 +22,7 @@ const RootLayout = () => {
   }
 
   return (
-    <View style={{backgroundColor: Colors.background, flex: 1}}>
+    <View style={globalStyles.background}>
       <Slot />
       <StatusBar style="light" />
     </View>
